@@ -1,5 +1,6 @@
 <img width="959" height="439" alt="image" src="https://github.com/user-attachments/assets/a63056f5-f624-4777-be44-e3be7ad546ea" />
-![Uploading image.png…]()
+<img width="959" height="437" alt="image" src="https://github.com/user-attachments/assets/7d408642-5ea6-4129-bc5e-390e64773f94" />
+
 
 
 # 🧺 F&R Laundry - Sistem Pencatatan Laundry
